@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VTS RUNNER - Online Code Compiler</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <span class="logo-icon">⚡</span>
+            <h1>VTS RUNNER</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#" class="nav-link active" data-page="home">Home</a></li>
+                <li><a href="#" class="nav-link" data-page="compiler">Compiler</a></li>
+                <li><a href="#" class="nav-link" data-page="about">About</a></li>
+                <li><a href="#" class="nav-link" data-page="contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions">
+            <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">🌙</button>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Home Page -->
+        <section id="home" class="page active">
+            <div class="hero">
+                <h2>The Ultimate Online Code Compiler</h2>
+                <p>A powerful, fast, and secure online IDE for developers. Write, compile, and run your code in multiple languages directly from your browser.</p>
+                <a href="#" class="cta-button" data-page="compiler">Start Coding Now</a>
+            </div>
+            
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">◇</div>
+                    <h3>Multi-Language Support</h3>
+                    <p>Compile and run code in popular programming languages including Python, JavaScript, Java, C++, and more.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⮑</div>
+                    <h3>Fast Execution</h3>
+                    <p>Our optimized compiler engine ensures quick code execution with minimal waiting time.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛡</div>
+                    <h3>Secure Environment</h3>
+                    <p>Your code runs in a secure sandboxed environment, protecting your system and data.</p>
+                </div>
+            </div>
+
+            <div class="how-it-works">
+                <h2>How It Works in 3 Simple Steps</h2>
+                <div class="steps-container">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <h3>Write Code</h3>
+                        <p>Choose your language and write your code in our clean, intuitive editor.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <h3>Run & Compile</h3>
+                        <p>Click the "Run Code" button to compile and execute your code on our servers.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <h3>View Output</h3>
+                        <p>See the results of your code instantly in the output panel.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="supported-languages">
+                <h2>Supported Languages</h2>
+                <div class="language-logos">
+                    <div class="lang-logo">Python</div>
+                    <div class="lang-logo">JavaScript</div>
+                    <div class="lang-logo">Java</div>
+                    <div class="lang-logo">C++</div>
+                    <div class="lang-logo">C</div>
+                </div>
+            </div>
+
+            <div class="testimonials">
+                <h2>What Our Users Say</h2>
+                <div class="testimonial-container">
+                    <div class="testimonial-card">
+                        <p>"VTS RUNNER has been a game-changer for my learning process. The interface is clean, and the execution is incredibly fast. Highly recommended!"</p>
+                        <div class="testimonial-author">- Alex Johnson, Student</div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>"As a developer, I often need to test small code snippets. This tool is perfect for that. It's reliable, secure, and supports all the languages I use."</p>
+                        <div class="testimonial-author">- Maria Garcia, Software Engineer</div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>"The best online compiler I've used. It's simple, intuitive, and does exactly what it promises. The multi-language support is a huge plus."</p>
+                        <div class="testimonial-author">- David Chen, Freelancer</div>
+                    </div>
+                </div>
+            </div>
+
+            <section class="final-cta">
+                <div class="cta-content">
+                    <h2>Ready to Start Coding?</h2>
+                    <p>Join thousands of developers and students who use VTS RUNNER every day. No setup, no hassle. Just code.</p>
+                    <a href="#" class="cta-button" data-page="compiler">Launch Compiler</a>
+                </div>
+            </section>
+
+        </section>
+
+        <!-- Compiler Page -->
+        <section id="compiler" class="page">
+            <div class="compiler-header">
+                <h2>Code Compiler</h2>
+                <div class="language-selector">
+                    <label for="language">Language:</label>
+                    <select id="language">
+                        <option value="python">Python</option>
+                        <option value="javascript">JavaScript</option>
+                        <option value="java">Java</option>
+                        <option value="cpp">C++</option>
+                        <option value="c">C</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="compiler-container">
+                <div class="code-editor">
+                    <div class="editor-header">
+                        <span>Code Editor</span>
+                        <div class="editor-actions">
+                            <button id="copy-btn">Copy Code</button>
+                            <button id="run-btn">Run Code</button>
+                        </div>
+                    </div>
+                    <textarea id="code-input" placeholder="Write your code here..."># Welcome to VTS RUNNER!
+# Write your Python code here and click "Run Code"
+
+def hello_world():
+    print("Hello, World!")
+    return "Code executed successfully!"
+
+hello_world()</textarea>
+                </div>
+                
+                <div class="output">
+                    <div class="output-header">
+                        <span>Output</span>
+                        <button id="clear-output-btn">Clear</button>
+                    </div>
+                    <div id="output-content" class="output-content">Output will be displayed here...</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Page -->
+        <section id="about" class="page">
+            <h2>About VTS RUNNER</h2>
+            <div class="page-content">
+                <p>VTS RUNNER is an innovative online code compiler designed to make coding accessible to everyone. Whether you're a student learning to code, a professional testing snippets, or a developer working on the go, CodeRunner provides a seamless coding experience.</p>
+                
+                <h3>Our Mission</h3>
+                <p>Our mission is to democratize coding by providing a free, accessible, and powerful platform for code compilation and execution. We believe that everyone should have the tools they need to bring their ideas to life through code.</p>
+                
+                <h3>Features</h3>
+                <ul>
+                    <li>Support for multiple programming languages</li>
+                    <li>Real-time code execution</li>
+                    <li>Clean and intuitive user interface</li>
+                    <li>Secure execution environment</li>
+                    <li>No installation required</li>
+                </ul>
+                
+                <h3>Technology</h3>
+                <p>VTS RUNNER is built with modern web technologies including HTML5, CSS3, and JavaScript. Our compiler backend utilizes secure containerization technology to ensure safe code execution.</p>
+            </div>
+        </section>
+
+        <!-- Contact Page -->
+        <section id="contact" class="page">
+            <h2>Contact Us</h2>
+            <div class="page-content">
+                <p>Have questions, suggestions, or need support? We'd love to hear from you! Fill out the form below and we'll get back to you as soon as possible.</p>
+                
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" placeholder="Enter your name">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" placeholder="Enter your email">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" placeholder="Enter the subject">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" placeholder="Enter your message"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4><span class="logo-icon">⚡</span> VTS RUNNER</h4>
+                <p>Run Code Anywhere, Anytime. A powerful online compiler for multiple programming languages.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#" class="nav-link" data-page="home">Home</a></li>
+                    <li><a href="#" class="nav-link" data-page="compiler">Compiler</a></li>
+                    <li><a href="#" class="nav-link" data-page="about">About</a></li>
+                    <li><a href="#" class="nav-link" data-page="contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#" class="social-icon" aria-label="Facebook">📘</a>
+                    <a href="#" class="social-icon" aria-label="Twitter">🐦</a>
+                    <a href="#" class="social-icon" aria-label="Instagram">📷</a>
+                    <a href="#" class="social-icon" aria-label="LinkedIn">💼</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 VTS RUNNER. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="/js/script.js"></script>
+</body>
+</html>
